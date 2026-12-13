@@ -1,0 +1,14 @@
+{
+  "groups": [
+    "Books",
+    "Electronics",
+    "Fashion",
+    "Home",
+    "Sports"
+  ],
+  "f_statistic": 472.459662640923,
+  "p_value": 0.0,
+  "alpha": 0.05,
+  "significant": true,
+  "interpretation": "At least one category mean differs statistically."
+}
